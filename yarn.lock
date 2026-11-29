@@ -3335,10 +3335,10 @@ globby@10.0.1:
     merge2 "^1.2.3"
     slash "^3.0.0"
 
-goober@2.0.19-next.1:
-  version "2.0.19-next.1"
-  resolved "https://registry.yarnpkg.com/goober/-/goober-2.0.19-next.1.tgz#6881ffba6346ed8cabc0872981771de791f855b3"
-  integrity sha512-1HlFxG2rYS6cag21p7stYv5f+sa0CQm8TCegcMIffBKDmfN30tLpCN0op4pDh2Xo34pwLe7PFYF6ZZRqovRX5A==
+goober@2.2.0:
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/goober/-/goober-2.2.0.tgz#a33cb36c15b6a94b9447bbf546ed121c96c46bae"
+  integrity sha512-VkDFI+icPVDEqAoKAFmcmmgWC/uSh02shJKwXD+hzC80Z0BehhnLm1KYLo8032l0Of2VyeZMQt5lVIG0xPic0A==
 
 got@^11.1.4:
   version "11.8.0"
